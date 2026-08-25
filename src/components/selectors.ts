@@ -4,6 +4,7 @@ export const Selectors = {
 
     SearchResultsPanel: 'div[role="feed"]',
     SearchResultCards: 'div[role="feed"] a.hfpxzc',
+    SearchResultsScroller: 'div[role="feed"]',
 
     Business: {
       Name: "h1.DUwDvf",
