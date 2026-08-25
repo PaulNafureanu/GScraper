@@ -1,6 +1,5 @@
 import type { BrowserContext } from "playwright";
-import { extractCardResult } from "../actions/extractCardResult.js";
-import { searchGMap } from "../actions/searchGMap.js";
+import { extractResults } from "../actions/extractResults.js";
 import { searchResults } from "../actions/searchResults.js";
 import { DelayConfig } from "../config.js";
 import { delay } from "./utils.js";
@@ -13,7 +12,6 @@ export async function loadPage(context: BrowserContext, URL: string): Promise<vo
     waitUntil: "domcontentloaded",
   });
 
-  // await searchGMap(page);
   const GMapsURLs = await searchResults(page);
   const results: CardResult[] = [];
 
@@ -22,7 +20,7 @@ export async function loadPage(context: BrowserContext, URL: string): Promise<vo
       waitUntil: "domcontentloaded",
     });
 
-    const result = await extractCardResult(page, gmapUrl);
+    const result = await extractResults(page, gmapUrl);
     results.push(result);
     console.log(result);
   }
