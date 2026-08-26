@@ -1,7 +1,11 @@
-export const RunConfig = {
+import type { RunConfig } from "./components/types.js";
+
+export const Config: RunConfig = {
   searchKeyword: "Dentists in New York",
   minRating: 3.7,
   maxRating: 4.8,
+  minReviews: undefined,
+  maxReviews: undefined,
 } as const;
 
 // Delays to mimick human behavior

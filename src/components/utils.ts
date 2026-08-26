@@ -1,5 +1,5 @@
 import type { Page } from "playwright";
-import { RunConfig } from "../config.js";
+import { Config } from "../config.js";
 import path from "path";
 
 export const delay = async (page: Page, timeout: number): Promise<void> => {
@@ -9,7 +9,7 @@ export const delay = async (page: Page, timeout: number): Promise<void> => {
 };
 
 export const buildGMapURL = () => {
-  const keyword = RunConfig.searchKeyword;
+  const keyword = Config.searchKeyword;
   const query = encodeURIComponent(keyword).replace(/%20/g, "+");
   return `https://www.google.com/maps/search/${query}`;
 };

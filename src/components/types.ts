@@ -12,3 +12,11 @@ export type CardResult = {
   pluscode: string | null;
   phone: string | null;
 };
+
+export type RunConfig = {
+  searchKeyword: string;
+  minRating: number | undefined;
+  maxRating: number | undefined;
+  minReviews: number | undefined;
+  maxReviews: number | undefined;
+};
