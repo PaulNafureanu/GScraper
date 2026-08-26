@@ -1,9 +1,8 @@
 import { runBrowser } from "./components/browser.js";
 import { runFilter } from "./components/filter.js";
-import { Config } from "./config.js";
 
 async function main(): Promise<void> {
-  // await runBrowser();
+  await runBrowser();
   await runFilter();
 }
 

@@ -1,16 +1,5 @@
 [
   {
-    "gmapUrl": "https://www.google.com/maps/place/Astoria+Modern+Family+Dental/data=!4m7!3m6!1s0x89c25f3bf614c8e7:0xb3990d2894c83635!8m2!3d40.759939!4d-73.918457!16s%2Fg%2F1td394zt!19sChIJ58gU9jtfwokRNTbIlCgNmbM?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Astoria Modern Family Dental",
-    "businessType": "Stomatolog",
-    "stars": 3.9,
-    "reviews": 177,
-    "address": "31-56 Steinway St, Astoria, NY 11103, Statele Unite ale Americii",
-    "website": "https://www.astoriamodernfamilydental.com/",
-    "pluscode": "Q35J+XJ Astoria, Queens, New York, Statele Unite ale Americii",
-    "phone": "+1 718-721-4700"
-  },
-  {
     "gmapUrl": "https://www.google.com/maps/place/Prabha+Krishnan,+DDS,+PC/data=!4m7!3m6!1s0x89c260992e41625d:0xba4548ba4f8c0e86!8m2!3d40.719715!4d-73.838763!16s%2Fg%2F1v9gwd26!19sChIJXWJBLplgwokRhg6MT7pIRbo?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
     "businessName": "Prabha Krishnan, DDS, PC",
     "businessType": "Parodontolog",
@@ -20,6 +9,17 @@
     "website": "http://www.yourgumspecialist.com/",
     "pluscode": "P596+VF Forest Hills, Queens, New York, Statele Unite ale Americii",
     "phone": "+1 718-268-5777"
+  },
+  {
+    "gmapUrl": "https://www.google.com/maps/place/Astoria+Modern+Family+Dental/data=!4m7!3m6!1s0x89c25f3bf614c8e7:0xb3990d2894c83635!8m2!3d40.759939!4d-73.918457!16s%2Fg%2F1td394zt!19sChIJ58gU9jtfwokRNTbIlCgNmbM?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
+    "businessName": "Astoria Modern Family Dental",
+    "businessType": "Stomatolog",
+    "stars": 3.9,
+    "reviews": 177,
+    "address": "31-56 Steinway St, Astoria, NY 11103, Statele Unite ale Americii",
+    "website": "https://www.astoriamodernfamilydental.com/",
+    "pluscode": "Q35J+XJ Astoria, Queens, New York, Statele Unite ale Americii",
+    "phone": "+1 718-721-4700"
   },
   {
     "gmapUrl": "https://www.google.com/maps/place/SoHo+Dental+Group+NYC/data=!4m7!3m6!1s0x89c259694751ca79:0x25cd80eb0b2b6e98!8m2!3d40.7237243!4d-73.9980316!16s%2Fg%2F11h6q7mnkb!19sChIJecpRR2lZwokRmG4rC-uAzSU?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
@@ -88,17 +88,6 @@
     "phone": "+1 212-763-3383"
   },
   {
-    "gmapUrl": "https://www.google.com/maps/place/City+Dental+Group+NYC/data=!4m7!3m6!1s0x89c25a115e46d915:0xf52cb27f5b311a25!8m2!3d40.7053407!4d-74.0138576!16s%2Fg%2F1vrqbkbt!19sChIJFdlGXhFawokRJRoxW3-yLPU?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "City Dental Group NYC",
-    "businessType": "Stomatolog",
-    "stars": 4.7,
-    "reviews": 321,
-    "address": "11 Broadway Lobby 4, New York, NY 10004, Statele Unite ale Americii",
-    "website": "https://citydentalnyc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-listing",
-    "pluscode": "PX4P+4F New York, Statele Unite ale Americii",
-    "phone": "+1 212-425-0505"
-  },
-  {
     "gmapUrl": "https://www.google.com/maps/place/Advanced+Dental+Arts+NYC/data=!4m7!3m6!1s0x89c258e51e770df9:0x742671c0d1a7adab!8m2!3d40.7318018!4d-73.9931647!16s%2Fg%2F1tkr05dr!19sChIJ-Q13HuVYwokRq62n0cBxJnQ?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
     "businessName": "Advanced Dental Arts NYC",
     "businessType": "Stomatolog",
@@ -110,6 +99,17 @@
     "phone": "+1 212-388-1170"
   },
   {
+    "gmapUrl": "https://www.google.com/maps/place/City+Dental+Group+NYC/data=!4m7!3m6!1s0x89c25a115e46d915:0xf52cb27f5b311a25!8m2!3d40.7053407!4d-74.0138576!16s%2Fg%2F1vrqbkbt!19sChIJFdlGXhFawokRJRoxW3-yLPU?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
+    "businessName": "City Dental Group NYC",
+    "businessType": "Stomatolog",
+    "stars": 4.7,
+    "reviews": 321,
+    "address": "11 Broadway Lobby 4, New York, NY 10004, Statele Unite ale Americii",
+    "website": "https://citydentalnyc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-listing",
+    "pluscode": "PX4P+4F New York, Statele Unite ale Americii",
+    "phone": "+1 212-425-0505"
+  },
+  {
     "gmapUrl": "https://www.google.com/maps/place/My+NYC+Dentist+-+34th+Street+Dental/data=!4m7!3m6!1s0x89c259ac39e91d7b:0x1d9f26a6aa6358a8!8m2!3d40.7522776!4d-73.991056!16s%2Fg%2F1tnqhxly!19sChIJex3pOaxZwokRqFhjqqYmnx0?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
     "businessName": "My NYC Dentist - 34th Street Dental",
     "businessType": "Stomatolog",
@@ -119,17 +119,6 @@
     "website": "http://www.mynyc-dentist.com/",
     "pluscode": "Q225+WH New York, Statele Unite ale Americii",
     "phone": "+1 212-564-8164"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Central+Park+West+Dentistry/data=!4m7!3m6!1s0x89c258f4ccafc231:0x33988e4bbf10151!8m2!3d40.7709628!4d-73.9824979!16s%2Fg%2F1vxg024g!19sChIJMcKvzPRYwokRUQHxu-SIOQM?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Central Park West Dentistry",
-    "businessType": "Stomatolog",
-    "stars": 4.8,
-    "reviews": 482,
-    "address": "1881 Broadway 4th Floor, New York, NY 10023, Statele Unite ale Americii",
-    "website": "https://cpwdentistry.com/",
-    "pluscode": "Q2C9+92 New York, Statele Unite ale Americii",
-    "phone": "+1 212-579-8885"
   },
   {
     "gmapUrl": "https://www.google.com/maps/place/Dentique+NYC/data=!4m7!3m6!1s0x89c25907518adf03:0x342cc6cd13648ca5!8m2!3d40.7513478!4d-73.9805538!16s%2Fg%2F119w8m_r3!19sChIJA9-KUQdZwokRpYxkE83GLDQ?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
@@ -165,15 +154,15 @@
     "phone": "+1 212-431-4582"
   },
   {
-    "gmapUrl": "https://www.google.com/maps/place/Smile+Cafe+Dental+Spa/data=!4m7!3m6!1s0x89c25906df402cbd:0xe3dfdda7048d573b!8m2!3d40.7486592!4d-73.9797464!16s%2Fg%2F1tf29lr7!19sChIJvSxA3wZZwokRO1eNBKfd3-M?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Smile Cafe Dental Spa",
-    "businessType": "Stomatolog estetician",
+    "gmapUrl": "https://www.google.com/maps/place/Smile+Lab+Dentistry+Union+Square/data=!4m7!3m6!1s0x89c259aedad24a7b:0x8756a28bf6f759fc!8m2!3d40.7342842!4d-73.9910219!16s%2Fg%2F11sttqv4p_!19sChIJe0rS2q5ZwokR_Fn39ouiVoc?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
+    "businessName": "Smile Lab Dentistry Union Square",
+    "businessType": "Stomatolog",
     "stars": 4.8,
-    "reviews": 1126,
-    "address": "Smile Cafe Dental Spa, 45 Park Ave Professional Unit 1, New York, NY 10016, Statele Unite ale Americii",
-    "website": "http://www.smilecafeny.com/",
-    "pluscode": "P2XC+F4 New York, Statele Unite ale Americii",
-    "phone": "+1 212-779-7743"
+    "reviews": 2396,
+    "address": "841 Broadway, New York, NY 10003, Statele Unite ale Americii",
+    "website": "https://smilelabny.com/?utm_campaign=gbp-listing",
+    "pluscode": "P2M5+PH New York, Statele Unite ale Americii",
+    "phone": "+1 332-286-4318"
   },
   {
     "gmapUrl": "https://www.google.com/maps/place/Tribeca+Dental+Studio/data=!4m7!3m6!1s0x89c25a1f28ea212f:0x8cc624aa1f7cdf25!8m2!3d40.7148418!4d-74.0090704!16s%2Fg%2F1tkr05lp!19sChIJLyHqKB9awokRJd98H6okxow?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
@@ -196,6 +185,17 @@
     "website": "https://www.heraldsquarecosmeticdental.com/",
     "pluscode": "Q225+QH New York, Statele Unite ale Americii",
     "phone": "+1 212-689-0024"
+  },
+  {
+    "gmapUrl": "https://www.google.com/maps/place/212+Dental+Care/data=!4m7!3m6!1s0x89c25900fd6f726b:0x47a3ff50cc79f99d!8m2!3d40.751693!4d-73.9803106!16s%2Fg%2F1263dk1vn!19sChIJa3Jv_QBZwokRnfl5zFD_o0c?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
+    "businessName": "212 Dental Care",
+    "businessType": "Clinică de stomatologie",
+    "stars": 4.7,
+    "reviews": 3387,
+    "address": "286 Madison Ave 10th Floor, New York, NY 10017, Statele Unite ale Americii",
+    "website": "http://212dentalcare.com/",
+    "pluscode": "Q229+MV New York, Statele Unite ale Americii",
+    "phone": "+1 888-506-9583"
   },
   {
     "gmapUrl": "https://www.google.com/maps/place/Park+Smiles+NYC+Cosmetic+Dentistry/data=!4m7!3m6!1s0x89c258a38ab23f69:0xad6f72ba9e7c2d8c!8m2!3d40.7843921!4d-73.9538405!16s%2Fg%2F11c20pzydh!19sChIJaT-yiqNYwokRjC18nrpyb60?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
@@ -251,170 +251,5 @@
     "website": "https://www.mynyc-dentist.com/",
     "pluscode": "P2V5+2F New York, Statele Unite ale Americii",
     "phone": "+1 212-206-7215"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Madison+Dental+Group/data=!4m7!3m6!1s0x89c258fb7691603f:0x819980b16ed0d0ac!8m2!3d40.7597893!4d-73.9737557!16s%2Fg%2F1td48x08!19sChIJP2CRdvtYwokRrNDQbrGAmYE?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Madison Dental Group",
-    "businessType": "Clinică de stomatologie",
-    "stars": 4.8,
-    "reviews": 495,
-    "address": "515 Madison Ave #2600, New York, NY 10022, Statele Unite ale Americii",
-    "website": "http://www.madisondental.com/",
-    "pluscode": "Q25G+WF New York, Statele Unite ale Americii",
-    "phone": "+1 212-935-9300"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/NYC+Dental+Professionals/data=!4m7!3m6!1s0x89c258fe3d2f6363:0x6d5225fcc661f752!8m2!3d40.7604658!4d-73.9706313!16s%2Fg%2F1hg4vvh60!19sChIJY2MvPf5YwokRUvdhxvwlUm0?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "NYC Dental Professionals",
-    "businessType": "Stomatolog",
-    "stars": 4.4,
-    "reviews": 199,
-    "address": "120 E 56th St #720, New York, NY 10022, Statele Unite ale Americii",
-    "website": "http://nycdentalprofessionals.com/",
-    "pluscode": "Q26H+5P New York, Statele Unite ale Americii",
-    "phone": "+1 212-922-9554"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Greene+Street+Dental/data=!4m7!3m6!1s0x89c2598eaa3a2e9b:0x1802d35f6afcc7a8!8m2!3d40.7232188!4d-74.0005998!16s%2Fg%2F1tdd1lxg!19sChIJmy46qo5ZwokRqMf8al_TAhg?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Greene Street Dental",
-    "businessType": "Stomatolog",
-    "stars": 4.8,
-    "reviews": 233,
-    "address": "72 Greene St Floor 3, New York, NY 10012, Statele Unite ale Americii",
-    "website": "https://greenestreetdental.com/",
-    "pluscode": "PXFX+7Q New York, Statele Unite ale Americii",
-    "phone": "+1 551-213-6511"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Downtown+Dental+Studio/data=!4m7!3m6!1s0x89c25a177d4bf5db:0x26a48754b05be010!8m2!3d40.7093724!4d-74.0099748!16s%2Fg%2F1tfk0s2q!19sChIJ2_VLfRdawokREOBbsFSHpCY?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Downtown Dental Studio",
-    "businessType": "Stomatolog estetician",
-    "stars": 4.8,
-    "reviews": 242,
-    "address": "160 Broadway #509, New York, NY 10038, Statele Unite ale Americii",
-    "website": "http://www.downtowndentalstudio.com/",
-    "pluscode": "PX5R+P2 New York, Statele Unite ale Americii",
-    "phone": "+1 680-205-5994"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Dental+Serenity+of+Manhattan/data=!4m7!3m6!1s0x89c258fb8bc3e887:0x919692beb8f435b4!8m2!3d40.7597372!4d-73.9738141!16s%2Fg%2F1pzqmmqm3!19sChIJh-jDi_tYwokRtDX0uL6SlpE?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Dental Serenity of Manhattan",
-    "businessType": "Clinică de stomatologie",
-    "stars": 4.8,
-    "reviews": 312,
-    "address": "515 Madison Ave #1212, New York, NY 10022, Statele Unite ale Americii",
-    "website": "https://www.dentalserenity.us/",
-    "pluscode": "Q25G+VF New York, Statele Unite ale Americii",
-    "phone": "+1 212-858-9266"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Central+Park+Dentistry+-+Cosmetic+Dentists/data=!4m7!3m6!1s0x89c258f092f14ad1:0x86d30b6f8f291d05!8m2!3d40.7649517!4d-73.9750827!16s%2Fg%2F11b75hpm5w!19sChIJ0UrxkvBYwokRBR0pj28L04Y?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Central Park Dentistry - Cosmetic Dentists",
-    "businessType": "Stomatolog estetician",
-    "stars": 4.8,
-    "reviews": 225,
-    "address": "30 Central Park S RM 2B, New York, NY 10019, Statele Unite ale Americii",
-    "website": "https://cpsdent.com/",
-    "pluscode": "Q27F+XX New York, Statele Unite ale Americii",
-    "phone": "+1 212-486-6211"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Soul+Dental+Chelsea/data=!4m7!3m6!1s0x89c259bdc4278a9d:0x362a66b135582c42!8m2!3d40.7393176!4d-73.9996499!16s%2Fg%2F11b7xrbg5c!19sChIJnYonxL1ZwokRQixYNbFmKjY?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Soul Dental Chelsea",
-    "businessType": "Stomatolog",
-    "stars": 4.7,
-    "reviews": 684,
-    "address": "200 W 15th St Unit 1A, New York, NY 10011, Statele Unite ale Americii",
-    "website": "http://souldentalnyc.com/?utm_campaign=gmb",
-    "pluscode": "P2Q2+P4 New York, Statele Unite ale Americii",
-    "phone": "+1 646-502-8416"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/East+Village+Dental+Center/data=!4m7!3m6!1s0x89c25978ff80773f:0x911957d6624cfc3d!8m2!3d40.7225596!4d-73.9802695!16s%2Fg%2F1tlgyw6w!19sChIJP3eA_3hZwokRPfxMYtZXGZE?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "East Village Dental Center",
-    "businessType": "Stomatolog",
-    "stars": 4.6,
-    "reviews": 645,
-    "address": "55 Loisaida Ave, New York, NY 10009, Statele Unite ale Americii",
-    "website": "https://eastvillagedentalcenter.com/",
-    "pluscode": "P2F9+2V New York, Statele Unite ale Americii",
-    "phone": "+1 682-382-9614"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Group+Health+Dental/data=!4m7!3m6!1s0x89c259acaa6973ef:0xab7326fdf199bc44!8m2!3d40.7557231!4d-73.9888607!16s%2Fg%2F1vzv4k_d!19sChIJ73NpqqxZwokRRLyZ8f0mc6s?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Group Health Dental",
-    "businessType": "Stomatolog",
-    "stars": 4.5,
-    "reviews": 1558,
-    "address": "230 W 41st St 15th Floor, New York, NY 10036, Statele Unite ale Americii",
-    "website": "https://grouphealthdental.com/",
-    "pluscode": "Q246+7F New York, Statele Unite ale Americii",
-    "phone": "+1 551-213-3428"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Midtown+Dental+Wellness/data=!4m7!3m6!1s0x89c258fb7394cc75:0xd9126b44c4ec58!8m2!3d40.7597557!4d-73.9737476!16s%2Fg%2F11c5btqsvj!19sChIJdcyUc_tYwokRWOzERGsS2QA?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Midtown Dental Wellness",
-    "businessType": "Stomatolog estetician",
-    "stars": 4.8,
-    "reviews": 277,
-    "address": "515 Madison Ave Ste 3303, New York, NY 10022, Statele Unite ale Americii",
-    "website": "https://nycdentalwellness.com/?utm_campaign=gmb",
-    "pluscode": "Q25G+WG New York, Statele Unite ale Americii",
-    "phone": "+1 212-751-1333"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/NYC+Dental+Associates/data=!4m7!3m6!1s0x89c2598c3de71371:0x617294ebe5aef2d!8m2!3d40.7245684!4d-74.0015098!16s%2Fg%2F1tdzs192!19sChIJcRPnPYxZwokRLe9avk4pFwY?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "NYC Dental Associates",
-    "businessType": "Clinică de stomatologie",
-    "stars": 4.4,
-    "reviews": 157,
-    "address": "155 Spring St Fl 4, New York, NY 10012, Statele Unite ale Americii",
-    "website": "http://www.nycdent.com/",
-    "pluscode": "PXFX+R9 New York, Statele Unite ale Americii",
-    "phone": "+1 212-226-1899"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Manhattan+Dental+Arts/data=!4m7!3m6!1s0x89c2588aaffbc6eb:0x7ae2db26e54b7056!8m2!3d40.7755114!4d-73.9826378!16s%2Fg%2F1th82w6r!19sChIJ68b7r4pYwokRVnBL5Sbb4no?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Manhattan Dental Arts",
-    "businessType": "Clinică de stomatologie",
-    "stars": 4.7,
-    "reviews": 488,
-    "address": "1995 Broadway Ste 200, New York, NY 10023, Statele Unite ale Americii",
-    "website": "https://www.manhattandentalarts.com/?utm_source=Google&utm_medium=Organic&utm_campaign=GBP-listing",
-    "pluscode": "Q2G8+6W New York, Statele Unite ale Americii",
-    "phone": "+1 646-759-2988"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Emergency+Dentist+NYC/data=!4m7!3m6!1s0x89c259a198a483b5:0xb9227f28dd37afe!8m2!3d40.7324422!4d-73.9897047!16s%2Fg%2F1hhkv4v66!19sChIJtYOkmKFZwokR_nrTjfInkgs?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Emergency Dentist NYC",
-    "businessType": "Stomatolog estetician",
-    "stars": 4.1,
-    "reviews": 267,
-    "address": "100 E 12th St, New York, NY 10003, Statele Unite ale Americii",
-    "website": "http://www.emergencydentistnyc.com/",
-    "pluscode": "P2J6+X4 New York, Statele Unite ale Americii",
-    "phone": "+1 646-336-8478"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Union+Square+Dental/data=!4m7!3m6!1s0x89c259a31a066065:0x80c0c9e07a0ef001!8m2!3d40.7399383!4d-73.9928676!16s%2Fg%2F1tgb8873!19sChIJZWAGGqNZwokRAfAOeuDJwIA?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Union Square Dental",
-    "businessType": "Clinică de stomatologie",
-    "stars": 4,
-    "reviews": 388,
-    "address": "29 W 19th St #1, New York, NY 10011, Statele Unite ale Americii",
-    "website": "https://www.unionsquaredentalny.com/",
-    "pluscode": "P2Q4+XV New York, Statele Unite ale Americii",
-    "phone": "+1 212-675-7877"
-  },
-  {
-    "gmapUrl": "https://www.google.com/maps/place/Tend+Dental+Wall+Street/data=!4m7!3m6!1s0x89c25b4b010e9041:0xe3cd28035ba38875!8m2!3d40.7058501!4d-74.0088264!16s%2Fg%2F11j0jqx37c!19sChIJQZAOAUtbwokRdYijWwMozeM?authuser=0&hl=ro&g_ep=EgoyMDI2MDgyMy4wIJJjKgBIAVAD&rclk=1",
-    "businessName": "Tend Dental Wall Street",
-    "businessType": "Stomatolog",
-    "stars": 4.4,
-    "reviews": 829,
-    "address": "63 Wall St, New York, NY 10005, Statele Unite ale Americii",
-    "website": "https://www.hellotend.com/site/studios/wall-street?utm_source=gmb&utm_medium=organic&utm_campaign=wallst+2002&utm_content=web",
-    "pluscode": "PX4R+8F New York, Statele Unite ale Americii",
-    "phone": "+1 917-336-3125"
   }
 ]
